@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quem somos | JSB RJ</title>
+<meta name="description" content="A juventude do PSB no estado do Rio de Janeiro, com socialismo criativo e participação popular.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%95%8A%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="jsb">
+<header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="JSB RJ, início">JSB<small>Rio de Janeiro</small></a>
+      <nav aria-label="Menu principal">
+        <a href="quem-somos.html">Quem Somos</a><a href="formacao.html">Formação</a><a href="agenda.html">Notícias &amp; Agenda</a>
+        <a href="artigos.html">Artigos</a><a href="contato.html">Fala JSB-RJ</a>
+      </nav>
+      <a class="btn" href="contato.html">Filie-se</a>
+    </div>
+  </header>
+<main>
+<div class="page-hero"><div class="wrap"><h1>Uma juventude de esquerda que acredita na democracia.</h1><p class="sub">A juventude do PSB no estado do Rio de Janeiro, com socialismo criativo e participação popular.</p></div></div>
+<section class="texto"><div class="wrap"><div class="rev"><h2>Radical é democratizar</h2>
+  <p>Somos a juventude do Partido Socialista Brasileiro no estado do Rio de Janeiro. Uma juventude de esquerda, que defende o socialismo criativo.</p>
+  <p>Acreditamos que ser radical é apresentar soluções concretas para a sociedade e fazer a sociedade participar da construção dessas soluções.</p>
+  <p>Baseamos todo o nosso trabalho, direcionamento e ações no manifesto do Partido Socialista Brasileiro, atualizado na autorreforma do partido em 2022.</p></div></div></section>
+  <section class="pilares"><div class="wrap"><h2 class="rev">Nossos valores</h2><div class="grade">
+  <article class="pilar rev"><h3>Autenticidade</h3><p>Nossa comunicação pauta o debate em vez de ser pautada. Ser autêntico é parte do que somos.</p></article>
+  <article class="pilar rev"><h3>Firmeza</h3><p>Firmeza na ideia, no projeto e na atitude, em cada ação da JSB-RJ.</p></article>
+  <article class="pilar rev"><h3>Clareza</h3><p>Nossos ideais aparecem sempre de forma clara. Somos de esquerda.</p></article></div></div></section>
+</main>
+<footer>
+    <div class="wrap">
+      <a class="logo" href="index.html">JSB<small>Rio de Janeiro</small></a>
+      <nav aria-label="Redes sociais">
+        <a href="https://www.instagram.com/jsb.rj">Instagram</a>
+        <a href="https://x.com/jsbriodejaneiro">X</a>
+        <a href="https://www.tiktok.com/@jsb.rj">TikTok</a>
+        <a href="https://www.facebook.com/JSBRio">Facebook</a>
+      </nav>
+      <a href="mailto:contato@jsbrj.org.br">contato@jsbrj.org.br</a>
+      <small>© 2026 Juventude Socialista Brasileira, Rio de Janeiro. Ocupar as redes e as ruas.</small>
+    </div>
+  </footer>
+</div>
+<script>
+(function(){
+  var els=document.querySelectorAll('.jsb .rev');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>

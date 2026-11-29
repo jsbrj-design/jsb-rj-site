@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JSB RJ: Juventude Socialista Brasileira do Rio de Janeiro</title>
+<meta name="description" content="A juventude do PSB no Rio de Janeiro: formação política, lutas estudantis e mobilização popular nos 92 municípios fluminenses. Ser radical é democratizar.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JSB RJ">
+<meta property="og:title" content="JSB RJ: Juventude que brota. Juventude que transforma.">
+<meta property="og:description" content="Formação política, lutas estudantis e mobilização popular em todo o estado do Rio de Janeiro.">
+<meta property="og:url" content="https://jsbrj.com.br/">
+<meta property="og:image" content="https://jsbrj.com.br/imagens/compartilhamento.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%95%8A%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+html{scroll-behavior:smooth}
+body{margin:0}
+.jsb{--verm:#FF0000;--lar:#FF3600;--ama:#FF9E00;--mag:#E8105A;--bordo:#B80A0A;--off:#FFF2E6;--preto:#111;
+  font-family:'Poppins',sans-serif;color:var(--preto);background:var(--off);line-height:1.6;overflow-x:hidden}
+.jsb *{box-sizing:border-box;margin:0;padding:0}
+.jsb a{color:inherit;text-decoration:none}
+.jsb h1,.jsb h2,.jsb h3{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:-.02em}
+.jsb :focus-visible{outline:4px solid var(--ama);outline-offset:3px}
+.jsb .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* Cabeçalho */
+.jsb .top{position:sticky;top:0;z-index:50;background:var(--preto);color:var(--off)}
+.jsb .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.jsb .logo{font-family:'Archivo Black',sans-serif;font-size:1.7rem;letter-spacing:-.03em}
+.jsb .logo small{display:block;font:700 .55rem 'Poppins',sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:-4px}
+.jsb .top nav{display:flex;gap:22px;font-weight:600;font-size:.9rem}
+.jsb .top nav a:hover{color:var(--ama)}
+
+/* Botões */
+.jsb .btn{display:inline-block;font-weight:700;padding:14px 28px;border:3px solid var(--preto);background:var(--ama);color:var(--preto);
+  box-shadow:5px 5px 0 var(--preto);transition:transform .15s,box-shadow .15s;cursor:pointer;font-size:1rem;font-family:inherit}
+.jsb .btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--preto)}
+.jsb .btn.alt{background:var(--off)}
+.jsb .top .btn{padding:8px 18px;font-size:.85rem;box-shadow:3px 3px 0 var(--ama);border-color:var(--ama)}
+
+/* Hero */
+.jsb .hero{position:relative;background:var(--verm);padding:84px 0 96px;overflow:hidden}
+.jsb .hero::before{content:"";position:absolute;inset:-20%;
+  background:radial-gradient(circle,var(--preto) 22%,transparent 24%) 0 0/22px 22px;opacity:.28;
+  -webkit-mask-image:linear-gradient(115deg,transparent 25%,#000 85%);mask-image:linear-gradient(115deg,transparent 25%,#000 85%);
+  animation:jsb-halftone 18s linear infinite}
+@keyframes jsb-halftone{to{background-position:220px 110px}}
+.jsb .hero .wrap{position:relative}
+.jsb .hero p.pre{font-weight:700;color:var(--off);margin-bottom:18px}
+.jsb .hero h1{font-size:clamp(3.4rem,14vw,10.5rem);color:var(--preto);animation:jsb-in .9s cubic-bezier(.2,.8,.2,1) both}
+.jsb .hero h1 span{display:block;color:var(--off);animation-delay:.15s}
+@keyframes jsb-in{from{transform:translateX(-8%);opacity:0}to{transform:none;opacity:1}}
+.jsb .hero p.sub{max-width:560px;font-size:1.15rem;font-weight:600;color:var(--off);margin:28px 0 32px}
+.jsb .hero .acoes{display:flex;gap:16px;flex-wrap:wrap}
+
+/* Faixa em movimento */
+.jsb .faixa{background:var(--preto);color:var(--ama);overflow:hidden;white-space:nowrap;padding:14px 0;border-block:4px solid var(--preto)}
+.jsb .faixa div{display:inline-block;font-family:'Archivo Black',sans-serif;font-size:1.5rem;text-transform:uppercase;animation:jsb-marq 28s linear infinite}
+.jsb .faixa b{display:inline-block;width:14px;height:14px;background:var(--lar);border-radius:50%;margin:0 28px}
+@keyframes jsb-marq{to{transform:translateX(-50%)}}
+
+/* Seções */
+.jsb section{padding:84px 0}
+.jsb h2{font-size:clamp(2.2rem,7vw,5rem);margin-bottom:28px}
+.jsb .quem .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.jsb .quem p{font-size:1.1rem;max-width:60ch}
+.jsb .foto{aspect-ratio:4/3;background:var(--verm);border:4px solid var(--preto);box-shadow:10px 10px 0 var(--preto);position:relative;overflow:hidden}
+.jsb .foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.3);mix-blend-mode:multiply;transition:transform .6s}
+.jsb .foto:hover img{transform:scale(1.06)}
+
+/* Pilares */
+.jsb .pilares{background:var(--ama)}
+.jsb .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.jsb .pilar{background:var(--off);border:4px solid var(--preto);padding:28px;box-shadow:8px 8px 0 var(--preto)}
+.jsb .pilar:nth-child(2){background:var(--verm);color:var(--off)}
+.jsb .pilar:nth-child(3){background:var(--preto);color:var(--off)}
+.jsb .pilar h3{font-size:1.7rem;margin-bottom:14px}
+
+/* Radical */
+.jsb .radical{background:var(--preto);color:var(--off)}
+.jsb .radical h2{color:var(--lar)}
+.jsb .radical p{font-size:1.15rem;max-width:62ch;margin-bottom:20px}
+.jsb blockquote{font-family:'Archivo Black',sans-serif;font-size:clamp(1.4rem,3.6vw,2.4rem);text-transform:uppercase;line-height:1.1;
+  color:var(--ama);border-left:10px solid var(--verm);padding-left:24px;margin-top:40px;max-width:24ch}
+.jsb blockquote cite{display:block;font:600 .9rem 'Poppins',sans-serif;color:var(--off);text-transform:none;margin-top:14px}
+
+/* Agenda */
+.jsb .agenda .grade .item{border-top:6px solid var(--verm);padding-top:16px}
+.jsb .agenda h3{font-size:1.35rem;margin:6px 0 8px}
+.jsb .agenda .data{font-weight:700;color:var(--bordo)}
+
+/* Filiação */
+.jsb .filie{background:var(--verm);color:var(--off)}
+.jsb .filie .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.jsb .filie h2{color:var(--preto)}
+.jsb form{display:grid;gap:14px}
+.jsb label{font-weight:700;font-size:.9rem}
+.jsb input{width:100%;padding:14px;border:3px solid var(--preto);background:var(--off);font:inherit;color:var(--preto)}
+
+/* Rodapé */
+.jsb footer{background:var(--preto);color:var(--off);padding:44px 0}
+.jsb footer .wrap{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center}
+.jsb footer nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:600}
+.jsb footer a:hover{color:var(--ama)}
+.jsb footer small{width:100%;opacity:.75}
+
+/* Aparecer ao rolar */
+.jsb .rev{opacity:0;transform:translateY(28px);transition:opacity .6s,transform .6s}
+.jsb .rev.on{opacity:1;transform:none}
+
+@media(max-width:820px){
+  .jsb .top nav{display:none}
+  .jsb .quem .wrap,.jsb .filie .wrap,.jsb .grade{grid-template-columns:1fr}
+  .jsb section{padding:60px 0}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .jsb *{animation:none!important;transition:none!important}
+  .jsb .rev{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+<div class="jsb">
+
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#inicio" aria-label="JSB RJ, início">JSB<small>Rio de Janeiro</small></a>
+      <nav aria-label="Menu principal">
+        <a href="#quem">Quem Somos</a><a href="#formacao">Formação</a><a href="#agenda">Notícias &amp; Agenda</a>
+        <a href="#artigos">Artigos</a><a href="#filie">Fala JSB-RJ</a>
+      </nav>
+      <a class="btn" href="#filie">Filie-se</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <div class="hero">
+      <div class="wrap">
+        <p class="pre">Juventude Socialista Brasileira, Rio de Janeiro</p>
+        <h1>Juventude <span>que brota.</span></h1>
+        <p class="sub">Transformamos indignação em ação coletiva, com formação política e participação direta nos 92 municípios do estado.</p>
+        <div class="acoes">
+          <a class="btn" href="#filie">Filie-se</a>
+          <a class="btn alt" href="#quem">Conheça a JSB-RJ</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="faixa" aria-hidden="true">
+      <div>Socialismo<b></b>Juventude<b></b>Transformação<b></b>Cultura<b></b>Participação<b></b>Mobilização<b></b>
+      Socialismo<b></b>Juventude<b></b>Transformação<b></b>Cultura<b></b>Participação<b></b>Mobilização<b></b></div>
+    </div>
+
+    <section class="quem" id="quem">
+      <div class="wrap">
+        <div class="rev">
+          <h2>A juventude não é só o futuro. É o presente.</h2>
+          <p>Somos a juventude do Partido Socialista Brasileiro no estado do Rio de Janeiro. Reunimos estudantes, jovens trabalhadores, artistas e lideranças comunitárias que querem disputar o presente das suas cidades.</p>
+        </div>
+        <!-- Coloque sua foto em imagens/foto-ato.jpg -->
+        <div class="foto rev"><img src="imagens/foto-ato.jpg" alt="Militantes da JSB-RJ reunidos com bandeiras em um ato"></div>
+      </div>
+    </section>
+
+    <section class="pilares" id="formacao">
+      <div class="wrap">
+        <h2 class="rev">Atuamos em três frentes</h2>
+        <div class="grade">
+          <article class="pilar rev"><h3>Formação política</h3><p>Cursos e materiais para capacitar a juventude na análise crítica e na ação política.</p></article>
+          <article class="pilar rev"><h3>Lutas estudantis</h3><p>Engajamento direto nas pautas da educação, mobilizando estudantes por seus direitos.</p></article>
+          <article class="pilar rev"><h3>Mobilização popular</h3><p>Atos, eventos e campanhas que ampliam a voz da juventude fluminense.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="radical">
+      <div class="wrap">
+        <h2 class="rev">Ser radical é democratizar.</h2>
+        <p class="rev">Para nós, radical é apresentar soluções concretas e fazer a sociedade participar de sua construção. Defendemos o socialismo democrático e criativo do manifesto do PSB: a democracia é o caminho, e a mudança vem da participação popular.</p>
+        <p class="rev">Sem atalhos autoritários, nem à direita nem à esquerda.</p>
+        <blockquote class="rev">Liberdade sem socialismo, de fato, liberdade não é.<cite>João Mangabeira</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="agenda" id="agenda">
+      <div class="wrap">
+        <h2 class="rev">Notícias e agenda</h2>
+        <!-- Textos de exemplo: substitua pelos eventos e notícias reais -->
+        <div class="grade">
+          <div class="item rev"><span class="data">Data do evento</span><h3>Título do próximo evento</h3><p>Descrição curta e local.</p></div>
+          <div class="item rev"><span class="data">Data do curso</span><h3>Próximo curso de formação</h3><p>Descrição curta e como se inscrever.</p></div>
+          <div class="item rev" id="artigos"><span class="data">Artigo recente</span><h3>Título do artigo</h3><p>Resumo em duas linhas. <a href="#"><u>Ler artigo</u></a></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="filie" id="filie">
+      <div class="wrap">
+        <div class="rev">
+          <h2>Fala, JSB-RJ</h2>
+          <p>Quer participar, tirar uma dúvida ou levar a JSB para a sua cidade? Preencha ao lado e a gente entra em contato.</p>
+        </div>
+        <!-- Este formulário ainda não envia dados: conecte a um serviço de formulários (ex.: Formspree) ou use um link de WhatsApp -->
+        <form class="rev" action="#" method="post">
+          <div><label for="jsb-nome">Nome</label><input id="jsb-nome" name="nome" required></div>
+          <div><label for="jsb-email">E-mail</label><input id="jsb-email" name="email" type="email" required></div>
+          <div><label for="jsb-zap">WhatsApp</label><input id="jsb-zap" name="whatsapp" type="tel"></div>
+          <div><label for="jsb-cidade">Município</label><input id="jsb-cidade" name="municipio"></div>
+          <button class="btn" type="submit">Quero participar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#inicio">JSB<small>Rio de Janeiro</small></a>
+      <nav aria-label="Redes sociais">
+        <a href="https://www.instagram.com/jsb.rj">Instagram</a>
+        <a href="https://x.com/jsbriodejaneiro">X</a>
+        <a href="https://www.tiktok.com/@jsb.rj">TikTok</a>
+        <a href="https://www.facebook.com/JSBRio">Facebook</a>
+      </nav>
+      <a href="mailto:contato@jsbrj.org.br">contato@jsbrj.org.br</a>
+      <small>© 2026 Juventude Socialista Brasileira, Rio de Janeiro. Ocupar as redes e as ruas.</small>
+    </div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.jsb .rev');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
